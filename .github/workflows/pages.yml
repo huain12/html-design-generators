@@ -26,6 +26,7 @@ jobs:
         run: |
           mkdir -p _site
           unzip -o html-design-generators.zip -d _site
+          cp -a google23948f65908bc3e6.html _site/
           ls -la _site
           test -f _site/index.html
       - uses: actions/configure-pages@v5
